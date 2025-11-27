@@ -1,0 +1,23 @@
+#label{
+    text-align:center;
+    font-size: 10rem;
+    
+}
+button{
+    border-radius: 5px;
+    padding:10px 20px;
+    background-color: cadetblue;
+    font-size:2rem;
+}
+#button{
+    text-align: center;
+
+}
+h1{
+    font-size: 3rem;
+    font-family: monospace;
+    text-decoration:underline;
+    font-style: italic;
+    color:blue;
+    text-align:center;
+}
